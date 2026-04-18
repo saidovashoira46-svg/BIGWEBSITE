@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./css/style.css">
+    <link rel="stylesheet" href="./css/media.css">
+    <title>Document</title>
+</head>
+<body>
+    <header>
+        <div class="nav">
+            <div class="logo">MY SITE</div>
+            <div class="menu-btn" onclick="toggleMenu()">☰</div>
+            <ul id="menu">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#services">Services</a></li>
+                <li><a href="#gallery">Gallery</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </div>
+    </header>
+    <section class="hero" id="home">
+        <div>
+            <h1>Katta Website</h1>
+            <p>HTML CSS JS da yasalgan zamonaviy sayt</p>
+            <a href="#services" class="btn">Boshlash</a>
+        </div>
+    </section>
+    <section id="about">
+        <div class="container">
+            <h2>About</h2>
+            <p>Bu katta demo website. Uni o'zgartirib o'zingizniki qilishingiz mumkin.</p>
+        </div>
+    </section>
+    <section id="services">
+        <div class="container">
+            <h2>Services</h2>
+            <div class="cards">
+                <div class="card">
+                    <h3>Web Design</h3>
+                    <p>Zamonaviy saytlar yaratish</p>
+                </div>
+                <div class="card">
+                    <h3>Frontend</h3>
+                    <p>HTML CSS JS loyihalar</p>
+                </div>
+                <div class="card">
+                    <h3>UI UX</h3>
+                    <p>Chiroyli interfeys dizayn</p>
+                </div>
+                <div class="card">
+                    <h3>Support</h3>
+                    <p>24/7 yordam</p>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section id="gallery">
+        <div class="container">
+            <h2>Gallery</h2>
+            <div class="gallery">
+                <img src="https://picsum.photos/400?1" />
+                <img src="https://picsum.photos/400?2" />
+                <img src="https://picsum.photos/400?3" />
+                <img src="https://picsum.photos/400?4" />
+                <img src="https://picsum.photos/400?5" />
+                <img src="https://picsum.photos/400?6" />
+            </div>
+        </div>
+    </section>
+    <section id="contact">
+        <div class="container contact">
+            <h2>Contact</h2>
+            <input placeholder="Ismingiz" />
+            <input placeholder="Email" />
+            <textarea rows="5" placeholder="Xabar"></textarea>
+            <button class="btn" onclick="sendMessage()">Yuborish</button>
+        </div>
+    </section>
+    <footer>
+        <p>© 2026 My Big Website</p>
+    </footer>
+    <script src="./script.js"></script>
+</body>
+</html>
